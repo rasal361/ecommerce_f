@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-body bg-cream-50 text-obsidian-900 transition-colors duration-300;
+  }
+
+  .dark body {
+    @apply bg-obsidian-900 text-cream-100;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-obsidian-900 dark:bg-cream-100 text-cream-50 dark:text-obsidian-900 font-body font-medium text-sm rounded-full transition-all duration-200 hover:opacity-80 active:scale-95 disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 border border-obsidian-900 dark:border-cream-200 text-obsidian-900 dark:text-cream-100 font-body font-medium text-sm rounded-full transition-all duration-200 hover:bg-obsidian-900 hover:text-cream-50 dark:hover:bg-cream-100 dark:hover:text-obsidian-900 active:scale-95;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2 text-obsidian-600 dark:text-cream-200 font-body font-medium text-sm rounded-lg transition-all duration-200 hover:bg-obsidian-900/5 dark:hover:bg-cream-100/5 active:scale-95;
+  }
+
+  .card {
+    @apply bg-white dark:bg-obsidian-800 rounded-2xl shadow-card dark:shadow-card-dark transition-all duration-300 hover:shadow-card-hover dark:hover:shadow-card-dark-hover;
+  }
+
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium font-mono;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-2.5 bg-white dark:bg-obsidian-700 border border-obsidian-900/10 dark:border-cream-100/10 rounded-xl text-sm font-body text-obsidian-900 dark:text-cream-100 placeholder:text-obsidian-900/40 dark:placeholder:text-cream-100/40 focus:outline-none focus:ring-2 focus:ring-obsidian-900/20 dark:focus:ring-cream-100/20 transition-all duration-200;
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-obsidian-900/20 dark:bg-cream-100/20 rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-obsidian-900/30 dark:bg-cream-100/30;
+}
+
+/* Toast override */
+.toast-custom {
+  font-family: 'DM Sans', sans-serif !important;
+  font-size: 14px !important;
+  border-radius: 12px !important;
+}
