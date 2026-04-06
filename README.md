@@ -2,12 +2,6 @@
 
 A clean, responsive e-commerce frontend built with React + Vite + Tailwind CSS.
 
-## 🚀 Quick Start
-
-```bash
-npm install
-npm run dev
-```
 
 ## 🛠️ Tech Stack
 
@@ -44,6 +38,7 @@ src/
 └── index.css               # Tailwind + custom styles
 ```
 
+
 ## ✨ Features
 
 - **Product Listing** — 16 curated products with image, title, price, rating
@@ -65,3 +60,12 @@ src/
 - **Font:** Playfair Display (headings) + DM Sans (body) + DM Mono (numbers/badges)
 - **Palette:** Cream whites + Obsidian blacks with warm amber accents
 - **Aesthetic:** Editorial minimalism — refined, clean, high contrast
+
+
+## 🚀 Quick Start
+
+```bash
+npm install
+npm run dev
+```
+
